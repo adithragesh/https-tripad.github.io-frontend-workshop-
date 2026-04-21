@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['"Instrument Serif"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<<body class="bg-[#FAF7F2] text-[#2B1810] font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-[#FAF7F2]/95 backdrop-blur-sm border-b border-[#2B1810]/5 transition-all">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-3xl tracking-tight">Grind.</a>
+            
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex gap-8 text-sm font-medium tracking-widest uppercase opacity-80">
+                <a href="#about" class="hover:text-[#D4763E] transition-colors">About</a>
+                <a href="#menu" class="hover:text-[#D4763E] transition-colors">Menu</a>
+                <a href="#visit" class="hover:text-[#D4763E] transition-colors">Visit</a>
+            </div>
+            
+            <!-- Mobile Nav Toggle -->
+            <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Toggle menu">
+                <span class="w-6 h-[2px] bg-[#2B1810]"></span>
+                <span class="w-6 h-[2px] bg-[#2B1810]"></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden flex-col bg-[#FAF7F2] border-b border-[#2B1810]/5 px-6 py-6 gap-6 text-sm font-medium tracking-widest uppercase opacity-80 shadow-sm md:hidden">
+            <a href="#about" class="block hover:text-[#D4763E] transition-colors">About</a>
+            <a href="#menu" class="block hover:text-[#D4763E] transition-colors">Menu</a>
+            <a href="#visit" class="block hover:text-[#D4763E] transition-colors">Visit</a>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-6">
+        <!-- Hero Section -->
+        <section class="min-h-screen flex flex-col justify-center pt-32 pb-20">
+            <div class="max-w-4xl">
+                <p class="text-xs sm:text-sm font-medium tracking-widest uppercase mb-6 sm:mb-8 opacity-70">
+                    A coffee shop for people who care about details.
+                </p>
+                
+                <h1 class="font-serif text-7xl sm:text-8xl md:text-[10rem] lg:text-[12rem] leading-[0.9] sm:leading-none mb-8 sm:mb-10 tracking-tight">
+                    Grind.
+                </h1>
+                
+                <p class="text-xl sm:text-2xl md:text-3xl leading-relaxed opacity-90 mb-10 sm:mb-12 max-w-2xl">
+                    Single-origin coffee. Considered interiors. Free wifi that actually works.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6 sm:gap-8">
+                    <a href="#visit" class="bg-[#D4763E] text-white rounded-full px-8 py-4 text-lg font-medium hover:bg-[#bd6331] transition-colors duration-300 w-full sm:w-auto text-center">
+                        Find us
+                    </a>
+                    <a href="#menu" class="text-lg font-medium underline decoration-2 underline-offset-8 decoration-[#D4763E]/30 hover:decoration-[#D4763E] transition-colors duration-300 self-center sm:self-auto mt-2 sm:mt-0">
+                        See the menu
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 sm:py-24 border-t border-[#2B1810]/10">
+            <h2 class="font-serif text-5xl md:text-6xl mb-12 sm:mb-16 tracking-tight">Why Grind</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24">
+                <div>
+                    <p class="text-lg sm:text-xl md:text-2xl leading-relaxed opacity-80">
+                        We believe that a great cup of coffee should be an experience, not just a transaction. Our philosophy centers on sourcing the finest single-origin beans, supporting ethical farming practices, and brewing with absolute precision. Beyond the cup, we've designed our space to be an oasis for creators, thinkers, and anyone who appreciates considered details.
+                    </p>
+                </div>
+                <div class="flex flex-col justify-center">
+                    <ul class="space-y-5 sm:space-y-6 text-lg sm:text-xl md:text-2xl opacity-90">
+                        <li class="flex items-start gap-4 sm:gap-5">
+                            <span class="text-[#D4763E] mt-1 sm:mt-1.5">•</span>
+                            <span>Ethically sourced, single-origin beans</span>
+                        </li>
+                        <li class="flex items-start gap-4 sm:gap-5">
+                            <span class="text-[#D4763E] mt-1 sm:mt-1.5">•</span>
+                            <span>Designed for long working sessions</span>
+                        </li>
+                        <li class="flex items-start gap-4 sm:gap-5">
+                            <span class="text-[#D4763E] mt-1 sm:mt-1.5">•</span>
+                            <span>Quiet hours, 2pm–5pm, Mon–Fri</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="py-20 sm:py-24 border-t border-[#2B1810]/10">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-serif text-5xl md:text-6xl mb-12 sm:mb-16 tracking-tight text-center">The Menu</h2>
+                
+                <div class="space-y-6 sm:space-y-8 mb-12 sm:mb-16">
+                    <div class="flex items-baseline justify-between gap-2 sm:gap-4 w-full">
+                        <span class="text-xl sm:text-2xl md:text-3xl tracking-wide whitespace-nowrap">Espresso</span>
+                        <div class="flex-grow border-b-[3px] border-dotted border-[#2B1810]/20 relative -top-1 sm:-top-2"></div>
+                        <span class="text-xl sm:text-2xl md:text-3xl font-medium">₹180</span>
+                    </div>
+                    <div class="flex items-baseline justify-between gap-2 sm:gap-4 w-full">
+                        <span class="text-xl sm:text-2xl md:text-3xl tracking-wide whitespace-nowrap">Flat White</span>
+                        <div class="flex-grow border-b-[3px] border-dotted border-[#2B1810]/20 relative -top-1 sm:-top-2"></div>
+                        <span class="text-xl sm:text-2xl md:text-3xl font-medium">₹220</span>
+                    </div>
+                    <div class="flex items-baseline justify-between gap-2 sm:gap-4 w-full">
+                        <span class="text-xl sm:text-2xl md:text-3xl tracking-wide whitespace-nowrap">Pour Over</span>
+                        <div class="flex-grow border-b-[3px] border-dotted border-[#2B1810]/20 relative -top-1 sm:-top-2"></div>
+                        <span class="text-xl sm:text-2xl md:text-3xl font-medium">₹280</span>
+                    </div>
+                    <div class="flex items-baseline justify-between gap-2 sm:gap-4 w-full">
+                        <span class="text-xl sm:text-2xl md:text-3xl tracking-wide whitespace-nowrap">Cold Brew</span>
+                        <div class="flex-grow border-b-[3px] border-dotted border-[#2B1810]/20 relative -top-1 sm:-top-2"></div>
+                        <span class="text-xl sm:text-2xl md:text-3xl font-medium">₹240</span>
+                    </div>
+                    <div class="flex items-baseline justify-between gap-2 sm:gap-4 w-full">
+                        <span class="text-xl sm:text-2xl md:text-3xl tracking-wide whitespace-nowrap">Matcha Latte</span>
+                        <div class="flex-grow border-b-[3px] border-dotted border-[#2B1810]/20 relative -top-1 sm:-top-2"></div>
+                        <span class="text-xl sm:text-2xl md:text-3xl font-medium">₹260</span>
+                    </div>
+                    <div class="flex items-baseline justify-between gap-2 sm:gap-4 w-full">
+                        <span class="text-xl sm:text-2xl md:text-3xl tracking-wide whitespace-nowrap">Affogato</span>
+                        <div class="flex-grow border-b-[3px] border-dotted border-[#2B1810]/20 relative -top-1 sm:-top-2"></div>
+                        <span class="text-xl sm:text-2xl md:text-3xl font-medium">₹320</span>
+                    </div>
+                </div>
+
+                <p class="text-center italic opacity-60 text-base sm:text-lg">
+                    Prices include GST. Beans change weekly.
+                </p>
+            </div>
+        </section>
+
+        <!-- Visit Section -->
+        <section id="visit" class="py-20 sm:py-24 border-t border-[#2B1810]/10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24 items-center">
+                <div>
+                    <h2 class="font-serif text-5xl md:text-6xl mb-6 sm:mb-8 tracking-tight">Come find us</h2>
+                    <p class="text-lg sm:text-xl md:text-2xl leading-relaxed opacity-90 mb-10 sm:mb-12 max-w-md">
+                        12, Design District, 2nd Floor.<br>
+                        Open 8am–8pm, closed Wednesdays.
+                    </p>
+                    <div class="flex items-center gap-6 text-base sm:text-lg font-medium">
+                        <a href="#" class="underline decoration-2 underline-offset-4 decoration-[#2B1810]/20 hover:decoration-[#D4763E] hover:text-[#D4763E] transition-colors">Instagram</a>
+                        <a href="#" class="underline decoration-2 underline-offset-4 decoration-[#2B1810]/20 hover:decoration-[#D4763E] hover:text-[#D4763E] transition-colors">Are.na</a>
+                    </div>
+                </div>
+                <div class="bg-stone-200 aspect-video rounded-2xl flex items-center justify-center shadow-inner">
+                    <span class="text-stone-500 font-medium text-lg uppercase tracking-widest">Map</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        });
+
+        // Close menu on link click
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                menu.classList.remove('flex');
+            });
+        });
+    </script>
+</body>
+</html>
